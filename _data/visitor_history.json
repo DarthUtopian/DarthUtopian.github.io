@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T23:53:29+00:00",
-  "total_visits": 981,
-  "location_count": 483,
+  "updated_at": "2026-11-29T22:48:25+00:00",
+  "total_visits": 986,
+  "location_count": 485,
   "locations": [
     {
       "lat": 37.7749,
@@ -38,7 +38,7 @@
       "lng": -97.0,
       "label": "United States, ,",
       "visits": 16,
-      "last_visit": "28-Nov-2026 23:24:07",
+      "last_visit": "29-Nov-2026 18:00:14",
       "x": 23.056,
       "y": 28.889,
       "size": 13.4
@@ -144,6 +144,16 @@
       "size": 10.92
     },
     {
+      "lat": 29.6997,
+      "lng": -95.5858,
+      "label": "United States, Texas, Houston",
+      "visits": 6,
+      "last_visit": "29-Nov-2026 05:33:24",
+      "x": 23.448,
+      "y": 33.5,
+      "size": 10.92
+    },
+    {
       "lat": 47.0379,
       "lng": -122.9007,
       "label": "United States, Washington, Olympia",
@@ -168,7 +178,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "28-Nov-2026 13:42:44",
+      "last_visit": "29-Nov-2026 11:10:16",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -201,16 +211,6 @@
       "last_visit": "23-Nov-2026 06:44:31",
       "x": 27.763,
       "y": 27.474,
-      "size": 10.58
-    },
-    {
-      "lat": 29.6997,
-      "lng": -95.5858,
-      "label": "United States, Texas, Houston",
-      "visits": 5,
-      "last_visit": "28-Nov-2026 02:56:19",
-      "x": 23.448,
-      "y": 33.5,
       "size": 10.58
     },
     {
@@ -318,7 +318,7 @@
       "lng": 126.9783,
       "label": "Korea, Republic of, Seoul-t'ukpyolsi, Seoul",
       "visits": 3,
-      "last_visit": "23-Nov-2026 15:24:19",
+      "last_visit": "29-Nov-2026 03:47:09",
       "x": 85.272,
       "y": 29.112,
       "size": 9.77
@@ -428,7 +428,7 @@
       "lng": -117.1573,
       "label": "United States, California, San Diego",
       "visits": 3,
-      "last_visit": "24-Nov-2026 03:04:19",
+      "last_visit": "29-Nov-2026 03:01:58",
       "x": 17.456,
       "y": 31.825,
       "size": 9.77
@@ -908,7 +908,7 @@
       "lng": -104.9878,
       "label": "United States, Colorado, Englewood",
       "visits": 2,
-      "last_visit": "28-Nov-2026 02:56:38",
+      "last_visit": "29-Nov-2026 05:33:46",
       "x": 20.837,
       "y": 27.973,
       "size": 9.26
@@ -1274,6 +1274,16 @@
       "size": 9.26
     },
     {
+      "lat": 40.4413,
+      "lng": -80.1064,
+      "label": "United States, Pennsylvania, Pittsburgh",
+      "visits": 2,
+      "last_visit": "29-Nov-2026 20:04:09",
+      "x": 27.748,
+      "y": 27.533,
+      "size": 9.26
+    },
+    {
       "lat": 30.2961,
       "lng": -97.7369,
       "label": "United States, Texas, Austin",
@@ -1358,7 +1368,7 @@
       "lng": -117.4291,
       "label": "United States, Washington, Spokane",
       "visits": 2,
-      "last_visit": "05-Nov-2026 05:32:15",
+      "last_visit": "29-Nov-2026 07:44:43",
       "x": 17.381,
       "y": 23.522,
       "size": 9.26
@@ -1371,6 +1381,16 @@
       "last_visit": "30-Jul-2026 08:37:18",
       "x": 16.007,
       "y": 23.816,
+      "size": 9.26
+    },
+    {
+      "lat": 43.0761,
+      "lng": -89.4104,
+      "label": "United States, Wisconsin, Madison",
+      "visits": 2,
+      "last_visit": "29-Nov-2026 05:26:08",
+      "x": 25.164,
+      "y": 26.069,
       "size": 9.26
     },
     {
