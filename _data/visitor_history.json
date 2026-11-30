@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T22:48:25+00:00",
-  "total_visits": 986,
+  "updated_at": "2026-11-30T04:01:22+00:00",
+  "total_visits": 987,
   "location_count": 485,
   "locations": [
     {
@@ -18,7 +18,7 @@
       "lng": -121.895,
       "label": "United States, California, San Jose",
       "visits": 72,
-      "last_visit": "25-Nov-2026 21:43:44",
+      "last_visit": "30-Nov-2026 01:42:13",
       "x": 16.14,
       "y": 29.256,
       "size": 18.0
@@ -38,7 +38,7 @@
       "lng": -97.0,
       "label": "United States, ,",
       "visits": 16,
-      "last_visit": "29-Nov-2026 18:00:14",
+      "last_visit": "29-Nov-2026 23:24:19",
       "x": 23.056,
       "y": 28.889,
       "size": 13.4
@@ -264,6 +264,16 @@
       "size": 10.2
     },
     {
+      "lat": 33.1192,
+      "lng": -117.0864,
+      "label": "United States, California, Escondido",
+      "visits": 4,
+      "last_visit": "30-Nov-2026 02:56:49",
+      "x": 17.476,
+      "y": 31.6,
+      "size": 10.2
+    },
+    {
       "lat": 33.7542,
       "lng": -118.2019,
       "label": "United States, California, Long Beach",
@@ -391,16 +401,6 @@
       "last_visit": "19-Oct-2026 07:13:04",
       "x": 16.156,
       "y": 27.929,
-      "size": 9.77
-    },
-    {
-      "lat": 33.1192,
-      "lng": -117.0864,
-      "label": "United States, California, Escondido",
-      "visits": 3,
-      "last_visit": "25-Nov-2026 08:03:59",
-      "x": 17.476,
-      "y": 31.6,
       "size": 9.77
     },
     {
