@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T15:59:55+00:00",
+  "updated_at": "2026-12-01T06:41:55+00:00",
   "total_visits": 987,
   "location_count": 485,
   "locations": [
@@ -8,7 +8,7 @@
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "30-Nov-2026 14:42:44",
+      "last_visit": "30-Nov-2026 22:24:31",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -18,7 +18,7 @@
       "lng": -121.895,
       "label": "United States, California, San Jose",
       "visits": 72,
-      "last_visit": "30-Nov-2026 01:42:13",
+      "last_visit": "30-Nov-2026 20:04:14",
       "x": 16.14,
       "y": 29.256,
       "size": 18.0
@@ -28,7 +28,7 @@
       "lng": -121.8705,
       "label": "United States, California, Milpitas",
       "visits": 22,
-      "last_visit": "24-Nov-2026 05:18:24",
+      "last_visit": "01-Dec-2026 04:11:54",
       "x": 16.147,
       "y": 29.2,
       "size": 14.5
@@ -118,7 +118,7 @@
       "lng": -79.9561,
       "label": "United States, Pennsylvania, Pittsburgh",
       "visits": 7,
-      "last_visit": "24-Nov-2026 20:41:05",
+      "last_visit": "01-Dec-2026 01:15:59",
       "x": 27.79,
       "y": 27.531,
       "size": 11.23
@@ -388,7 +388,7 @@
       "lng": -122.371,
       "label": "United States, California, Burlingame",
       "visits": 3,
-      "last_visit": "05-Nov-2026 03:09:07",
+      "last_visit": "01-Dec-2026 02:54:29",
       "x": 16.008,
       "y": 29.129,
       "size": 9.77
@@ -548,7 +548,7 @@
       "lng": -122.3321,
       "label": "United States, Washington, Seattle",
       "visits": 3,
-      "last_visit": "23-Nov-2026 01:14:57",
+      "last_visit": "01-Dec-2026 00:26:47",
       "x": 16.019,
       "y": 23.552,
       "size": 9.77
@@ -1718,7 +1718,7 @@
       "lng": 106.5528,
       "label": "China, Chongqing, Chongqing",
       "visits": 1,
-      "last_visit": "23-Oct-2026 00:52:59",
+      "last_visit": "01-Dec-2026 01:27:30",
       "x": 79.598,
       "y": 33.576,
       "size": 8.6
@@ -3258,7 +3258,7 @@
       "lng": -104.8738,
       "label": "United States, Colorado, Englewood",
       "visits": 1,
-      "last_visit": "24-Nov-2026 02:53:22",
+      "last_visit": "01-Dec-2026 04:19:48",
       "x": 20.868,
       "y": 27.987,
       "size": 8.6
