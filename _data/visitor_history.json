@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T06:41:55+00:00",
+  "updated_at": "2026-12-02T04:09:34+00:00",
   "total_visits": 987,
   "location_count": 485,
   "locations": [
@@ -8,7 +8,7 @@
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "30-Nov-2026 22:24:31",
+      "last_visit": "01-Dec-2026 14:55:01",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -18,7 +18,7 @@
       "lng": -121.895,
       "label": "United States, California, San Jose",
       "visits": 72,
-      "last_visit": "30-Nov-2026 20:04:14",
+      "last_visit": "01-Dec-2026 18:45:01",
       "x": 16.14,
       "y": 29.256,
       "size": 18.0
@@ -38,7 +38,7 @@
       "lng": -97.0,
       "label": "United States, ,",
       "visits": 16,
-      "last_visit": "29-Nov-2026 23:24:19",
+      "last_visit": "02-Dec-2026 04:06:31",
       "x": 23.056,
       "y": 28.889,
       "size": 13.4
@@ -148,7 +148,7 @@
       "lng": -95.5858,
       "label": "United States, Texas, Houston",
       "visits": 6,
-      "last_visit": "30-Nov-2026 05:58:10",
+      "last_visit": "01-Dec-2026 18:45:42",
       "x": 23.448,
       "y": 33.5,
       "size": 10.92
@@ -168,7 +168,7 @@
       "lng": -74.0552,
       "label": "Canada, Quebec, Les C�dres",
       "visits": 5,
-      "last_visit": "23-Nov-2026 01:10:20",
+      "last_visit": "02-Dec-2026 00:15:38",
       "x": 29.429,
       "y": 24.828,
       "size": 10.58
@@ -178,7 +178,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "30-Nov-2026 13:35:02",
+      "last_visit": "01-Dec-2026 16:41:59",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -378,7 +378,7 @@
       "lng": -122.2536,
       "label": "United States, California, Berkeley",
       "visits": 3,
-      "last_visit": "22-Nov-2026 03:12:16",
+      "last_visit": "02-Dec-2026 03:24:44",
       "x": 16.041,
       "y": 28.963,
       "size": 9.77
@@ -548,7 +548,7 @@
       "lng": -122.3321,
       "label": "United States, Washington, Seattle",
       "visits": 3,
-      "last_visit": "01-Dec-2026 00:26:47",
+      "last_visit": "02-Dec-2026 01:44:31",
       "x": 16.019,
       "y": 23.552,
       "size": 9.77
@@ -998,7 +998,7 @@
       "lng": -76.5967,
       "label": "United States, Maryland, Baltimore",
       "visits": 2,
-      "last_visit": "16-Nov-2026 20:50:33",
+      "last_visit": "02-Dec-2026 02:31:14",
       "x": 28.723,
       "y": 28.151,
       "size": 9.26
@@ -2868,7 +2868,7 @@
       "lng": -117.0842,
       "label": "United States, California, Chula Vista",
       "visits": 1,
-      "last_visit": "01-Sep-2026 20:55:41",
+      "last_visit": "02-Dec-2026 02:57:54",
       "x": 17.477,
       "y": 31.867,
       "size": 8.6
