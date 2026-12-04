@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:28:46+00:00",
+  "updated_at": "2026-12-04T14:03:23+00:00",
   "total_visits": 989,
   "location_count": 487,
   "locations": [
@@ -8,7 +8,7 @@
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "03-Dec-2026 01:26:32",
+      "last_visit": "04-Dec-2026 08:06:50",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -388,7 +388,7 @@
       "lng": -122.371,
       "label": "United States, California, Burlingame",
       "visits": 3,
-      "last_visit": "01-Dec-2026 02:54:29",
+      "last_visit": "04-Dec-2026 05:59:08",
       "x": 16.008,
       "y": 29.129,
       "size": 9.77
@@ -2398,7 +2398,7 @@
       "lng": 28.8575,
       "label": "Moldova, Republic of, , Chisinau",
       "visits": 1,
-      "last_visit": "28-Aug-2026 12:28:23",
+      "last_visit": "04-Dec-2026 08:13:22",
       "x": 58.016,
       "y": 23.886,
       "size": 8.6
@@ -4198,7 +4198,7 @@
       "lng": -81.6374,
       "label": "United States, Ohio, Akron",
       "visits": 1,
-      "last_visit": "18-Oct-2026 15:03:25",
+      "last_visit": "04-Dec-2026 05:34:35",
       "x": 27.323,
       "y": 27.137,
       "size": 8.6
