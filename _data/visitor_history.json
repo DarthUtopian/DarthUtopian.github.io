@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T04:09:25+00:00",
-  "total_visits": 988,
-  "location_count": 486,
+  "updated_at": "2026-12-04T05:28:46+00:00",
+  "total_visits": 989,
+  "location_count": 487,
   "locations": [
     {
       "lat": 37.7749,
@@ -58,7 +58,7 @@
       "lng": 116.3883,
       "label": "China, Beijing, Beijing",
       "visits": 9,
-      "last_visit": "25-Nov-2026 09:20:22",
+      "last_visit": "03-Dec-2026 14:29:29",
       "x": 82.33,
       "y": 27.817,
       "size": 11.8
@@ -178,7 +178,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "03-Dec-2026 01:30:15",
+      "last_visit": "03-Dec-2026 21:55:45",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -198,7 +198,7 @@
       "lng": -84.4635,
       "label": "United States, Georgia, Atlanta",
       "visits": 5,
-      "last_visit": "28-Nov-2026 02:53:50",
+      "last_visit": "04-Dec-2026 04:18:00",
       "x": 26.538,
       "y": 31.183,
       "size": 10.58
@@ -228,7 +228,7 @@
       "lng": 105.0,
       "label": "China, ,",
       "visits": 4,
-      "last_visit": "28-Nov-2026 09:37:37",
+      "last_visit": "03-Dec-2026 11:04:37",
       "x": 79.167,
       "y": 30.556,
       "size": 10.2
@@ -288,7 +288,7 @@
       "lng": -79.9959,
       "label": "United States, Pennsylvania, Pittsburgh",
       "visits": 4,
-      "last_visit": "16-Nov-2026 21:12:50",
+      "last_visit": "03-Dec-2026 19:16:27",
       "x": 27.779,
       "y": 27.533,
       "size": 10.2
@@ -3268,7 +3268,7 @@
       "lng": -104.8738,
       "label": "United States, Colorado, Englewood",
       "visits": 1,
-      "last_visit": "01-Dec-2026 04:19:48",
+      "last_visit": "03-Dec-2026 09:26:10",
       "x": 20.868,
       "y": 27.987,
       "size": 8.6
@@ -3621,6 +3621,16 @@
       "last_visit": "05-Aug-2026 19:15:37",
       "x": 25.857,
       "y": 27.542,
+      "size": 8.6
+    },
+    {
+      "lat": 40.4763,
+      "lng": -86.9571,
+      "label": "United States, Indiana, West Lafayette",
+      "visits": 1,
+      "last_visit": "03-Dec-2026 18:38:44",
+      "x": 25.845,
+      "y": 27.513,
       "size": 8.6
     },
     {
