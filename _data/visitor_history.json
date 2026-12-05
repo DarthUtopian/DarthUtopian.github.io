@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:06:51+00:00",
+  "updated_at": "2026-12-05T03:45:19+00:00",
   "total_visits": 989,
   "location_count": 487,
   "locations": [
@@ -18,7 +18,7 @@
       "lng": -121.895,
       "label": "United States, California, San Jose",
       "visits": 72,
-      "last_visit": "01-Dec-2026 18:45:01",
+      "last_visit": "05-Dec-2026 02:31:25",
       "x": 16.14,
       "y": 29.256,
       "size": 18.0
@@ -178,7 +178,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "03-Dec-2026 21:55:45",
+      "last_visit": "05-Dec-2026 00:29:40",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -198,7 +198,7 @@
       "lng": -84.4635,
       "label": "United States, Georgia, Atlanta",
       "visits": 5,
-      "last_visit": "04-Dec-2026 04:18:00",
+      "last_visit": "05-Dec-2026 02:58:26",
       "x": 26.538,
       "y": 31.183,
       "size": 10.58
