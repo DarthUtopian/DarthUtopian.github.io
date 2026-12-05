@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T13:05:21+00:00",
+  "updated_at": "2026-12-05T21:25:36+00:00",
   "total_visits": 989,
   "location_count": 487,
   "locations": [
@@ -38,7 +38,7 @@
       "lng": -97.0,
       "label": "United States, ,",
       "visits": 16,
-      "last_visit": "02-Dec-2026 04:06:31",
+      "last_visit": "05-Dec-2026 18:28:40",
       "x": 23.056,
       "y": 28.889,
       "size": 13.4
@@ -298,7 +298,7 @@
       "lng": -75.7,
       "label": "Canada, Ontario, Ottawa",
       "visits": 3,
-      "last_visit": "03-Dec-2026 02:47:20",
+      "last_visit": "05-Dec-2026 19:45:27",
       "x": 28.972,
       "y": 24.769,
       "size": 9.77
