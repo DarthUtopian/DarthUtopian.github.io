@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-06T02:37:41+00:00",
-  "total_visits": 990,
-  "location_count": 488,
+  "updated_at": "2026-12-06T20:07:04+00:00",
+  "total_visits": 992,
+  "location_count": 489,
   "locations": [
     {
       "lat": 37.7749,
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "06-Dec-2026 00:53:03",
+      "last_visit": "06-Dec-2026 19:07:16",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -178,7 +178,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "05-Dec-2026 00:29:40",
+      "last_visit": "06-Dec-2026 04:45:56",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -198,7 +198,7 @@
       "lng": -84.4635,
       "label": "United States, Georgia, Atlanta",
       "visits": 5,
-      "last_visit": "05-Dec-2026 02:58:26",
+      "last_visit": "06-Dec-2026 07:57:46",
       "x": 26.538,
       "y": 31.183,
       "size": 10.58
@@ -581,6 +581,16 @@
       "last_visit": "14-Oct-2026 23:18:39",
       "x": 27.817,
       "y": 25.969,
+      "size": 9.26
+    },
+    {
+      "lat": 43.4476,
+      "lng": -79.6686,
+      "label": "Canada, Ontario, Oakville",
+      "visits": 2,
+      "last_visit": "06-Dec-2026 18:41:32",
+      "x": 27.87,
+      "y": 25.862,
       "size": 9.26
     },
     {
@@ -1494,6 +1504,16 @@
       "size": 8.6
     },
     {
+      "lat": -25.4167,
+      "lng": -49.25,
+      "label": "Brazil, Parana, Curitiba",
+      "visits": 1,
+      "last_visit": "06-Dec-2026 10:55:32",
+      "x": 36.319,
+      "y": 64.12,
+      "size": 8.6
+    },
+    {
       "lat": -9.4,
       "lng": -40.5,
       "label": "Brazil, Pernambuco, Petrolina",
@@ -1611,16 +1631,6 @@
       "last_visit": "16-Jun-2026 17:05:00",
       "x": 27.875,
       "y": 25.778,
-      "size": 8.6
-    },
-    {
-      "lat": 43.4476,
-      "lng": -79.6686,
-      "label": "Canada, Ontario, Oakville",
-      "visits": 1,
-      "last_visit": "05-Dec-2026 23:03:55",
-      "x": 27.87,
-      "y": 25.862,
       "size": 8.6
     },
     {
