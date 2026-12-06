@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-05T21:25:36+00:00",
-  "total_visits": 989,
-  "location_count": 487,
+  "updated_at": "2026-12-06T02:37:41+00:00",
+  "total_visits": 990,
+  "location_count": 488,
   "locations": [
     {
       "lat": 37.7749,
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "04-Dec-2026 18:46:31",
+      "last_visit": "06-Dec-2026 00:53:03",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -118,7 +118,7 @@
       "lng": -79.9561,
       "label": "United States, Pennsylvania, Pittsburgh",
       "visits": 7,
-      "last_visit": "03-Dec-2026 02:58:42",
+      "last_visit": "05-Dec-2026 23:13:46",
       "x": 27.79,
       "y": 27.531,
       "size": 11.23
@@ -908,7 +908,7 @@
       "lng": -104.9878,
       "label": "United States, Colorado, Englewood",
       "visits": 2,
-      "last_visit": "04-Dec-2026 14:18:25",
+      "last_visit": "06-Dec-2026 00:53:19",
       "x": 20.837,
       "y": 27.973,
       "size": 9.26
@@ -1618,7 +1618,7 @@
       "lng": -79.6686,
       "label": "Canada, Ontario, Oakville",
       "visits": 1,
-      "last_visit": "05-Oct-2026 02:30:16",
+      "last_visit": "05-Dec-2026 23:03:55",
       "x": 27.87,
       "y": 25.862,
       "size": 8.6
@@ -2651,6 +2651,16 @@
       "last_visit": "02-Aug-2026 16:11:36",
       "x": 60.426,
       "y": 23.83,
+      "size": 8.6
+    },
+    {
+      "lat": 51.5333,
+      "lng": 0.083300000000008,
+      "label": "United Kingdom, Barking and Dagenham, Barking",
+      "visits": 1,
+      "last_visit": "05-Dec-2026 22:22:27",
+      "x": 50.023,
+      "y": 21.37,
       "size": 8.6
     },
     {
