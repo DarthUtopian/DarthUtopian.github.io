@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:07:04+00:00",
+  "updated_at": "2026-12-07T01:59:48+00:00",
   "total_visits": 992,
   "location_count": 489,
   "locations": [
@@ -38,7 +38,7 @@
       "lng": -97.0,
       "label": "United States, ,",
       "visits": 16,
-      "last_visit": "05-Dec-2026 18:28:40",
+      "last_visit": "07-Dec-2026 00:25:35",
       "x": 23.056,
       "y": 28.889,
       "size": 13.4
@@ -178,7 +178,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "06-Dec-2026 04:45:56",
+      "last_visit": "06-Dec-2026 23:45:21",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -378,7 +378,7 @@
       "lng": -122.2536,
       "label": "United States, California, Berkeley",
       "visits": 3,
-      "last_visit": "02-Dec-2026 03:24:44",
+      "last_visit": "07-Dec-2026 00:47:40",
       "x": 16.041,
       "y": 28.963,
       "size": 9.77
