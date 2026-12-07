@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:59:48+00:00",
+  "updated_at": "2026-12-07T11:22:52+00:00",
   "total_visits": 992,
   "location_count": 489,
   "locations": [
@@ -8,7 +8,7 @@
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "06-Dec-2026 19:07:16",
+      "last_visit": "07-Dec-2026 04:33:39",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -388,7 +388,7 @@
       "lng": -122.371,
       "label": "United States, California, Burlingame",
       "visits": 3,
-      "last_visit": "04-Dec-2026 05:59:08",
+      "last_visit": "07-Dec-2026 02:55:40",
       "x": 16.008,
       "y": 29.129,
       "size": 9.77
