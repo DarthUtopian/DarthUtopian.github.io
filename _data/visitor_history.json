@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T11:22:52+00:00",
-  "total_visits": 992,
+  "updated_at": "2026-12-08T00:42:31+00:00",
+  "total_visits": 993,
   "location_count": 489,
   "locations": [
     {
@@ -8,7 +8,7 @@
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "07-Dec-2026 04:33:39",
+      "last_visit": "07-Dec-2026 20:58:45",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -18,7 +18,7 @@
       "lng": -121.895,
       "label": "United States, California, San Jose",
       "visits": 72,
-      "last_visit": "05-Dec-2026 02:31:25",
+      "last_visit": "07-Dec-2026 19:59:36",
       "x": 16.14,
       "y": 29.256,
       "size": 18.0
@@ -124,6 +124,16 @@
       "size": 11.23
     },
     {
+      "lat": 29.6997,
+      "lng": -95.5858,
+      "label": "United States, Texas, Houston",
+      "visits": 7,
+      "last_visit": "07-Dec-2026 18:19:49",
+      "x": 23.448,
+      "y": 33.5,
+      "size": 11.23
+    },
+    {
       "lat": 31.0456,
       "lng": 121.3997,
       "label": "China, Shanghai, Shanghai",
@@ -141,16 +151,6 @@
       "last_visit": "21-Sep-2026 16:26:19",
       "x": 29.742,
       "y": 27.051,
-      "size": 10.92
-    },
-    {
-      "lat": 29.6997,
-      "lng": -95.5858,
-      "label": "United States, Texas, Houston",
-      "visits": 6,
-      "last_visit": "04-Dec-2026 14:18:05",
-      "x": 23.448,
-      "y": 33.5,
       "size": 10.92
     },
     {
@@ -178,7 +178,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "06-Dec-2026 23:45:21",
+      "last_visit": "07-Dec-2026 20:42:32",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -348,7 +348,7 @@
       "lng": 15.0,
       "label": "Sweden, ,",
       "visits": 3,
-      "last_visit": "23-Nov-2026 20:13:32",
+      "last_visit": "07-Dec-2026 20:38:36",
       "x": 54.167,
       "y": 15.556,
       "size": 9.77
