@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T00:42:31+00:00",
+  "updated_at": "2026-12-08T11:44:05+00:00",
   "total_visits": 993,
   "location_count": 489,
   "locations": [
@@ -8,7 +8,7 @@
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "07-Dec-2026 20:58:45",
+      "last_visit": "08-Dec-2026 09:58:31",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -18,7 +18,7 @@
       "lng": -121.895,
       "label": "United States, California, San Jose",
       "visits": 72,
-      "last_visit": "07-Dec-2026 19:59:36",
+      "last_visit": "08-Dec-2026 03:36:52",
       "x": 16.14,
       "y": 29.256,
       "size": 18.0
@@ -198,7 +198,7 @@
       "lng": -84.4635,
       "label": "United States, Georgia, Atlanta",
       "visits": 5,
-      "last_visit": "06-Dec-2026 07:57:46",
+      "last_visit": "08-Dec-2026 02:57:01",
       "x": 26.538,
       "y": 31.183,
       "size": 10.58
@@ -238,7 +238,7 @@
       "lng": 7.1,
       "label": "Germany, Nordrhein-Westfalen, Bonn",
       "visits": 4,
-      "last_visit": "24-Nov-2026 14:53:04",
+      "last_visit": "08-Dec-2026 10:25:09",
       "x": 51.972,
       "y": 21.815,
       "size": 10.2
@@ -288,7 +288,7 @@
       "lng": -79.9959,
       "label": "United States, Pennsylvania, Pittsburgh",
       "visits": 4,
-      "last_visit": "03-Dec-2026 19:16:27",
+      "last_visit": "08-Dec-2026 04:19:27",
       "x": 27.779,
       "y": 27.533,
       "size": 10.2
@@ -1178,7 +1178,7 @@
       "lng": -73.9972,
       "label": "United States, New York, New York",
       "visits": 2,
-      "last_visit": "26-Jul-2026 19:01:01",
+      "last_visit": "08-Dec-2026 07:20:12",
       "x": 29.445,
       "y": 27.36,
       "size": 9.26
