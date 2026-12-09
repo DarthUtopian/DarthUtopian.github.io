@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T07:50:36+00:00",
+  "updated_at": "2026-12-09T23:13:32+00:00",
   "total_visits": 993,
   "location_count": 489,
   "locations": [
@@ -8,7 +8,7 @@
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "08-Dec-2026 19:09:20",
+      "last_visit": "09-Dec-2026 21:09:41",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -38,7 +38,7 @@
       "lng": -97.0,
       "label": "United States, ,",
       "visits": 16,
-      "last_visit": "07-Dec-2026 00:25:35",
+      "last_visit": "09-Dec-2026 23:07:58",
       "x": 23.056,
       "y": 28.889,
       "size": 13.4
@@ -178,7 +178,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "08-Dec-2026 22:54:40",
+      "last_visit": "09-Dec-2026 15:28:47",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -598,7 +598,7 @@
       "lng": -79.4167,
       "label": "Canada, Ontario, Toronto",
       "visits": 2,
-      "last_visit": "09-Dec-2026 04:26:06",
+      "last_visit": "09-Dec-2026 14:35:19",
       "x": 27.94,
       "y": 25.741,
       "size": 9.26
@@ -1978,7 +1978,7 @@
       "lng": 120.1614,
       "label": "China, Zhejiang, Hangzhou",
       "visits": 1,
-      "last_visit": "26-Nov-2026 09:39:28",
+      "last_visit": "09-Dec-2026 19:16:33",
       "x": 83.378,
       "y": 33.17,
       "size": 8.6
@@ -2338,7 +2338,7 @@
       "lng": 127.5,
       "label": "Korea, Republic of, ,",
       "visits": 1,
-      "last_visit": "14-Nov-2026 14:37:20",
+      "last_visit": "09-Dec-2026 12:18:20",
       "x": 85.417,
       "y": 29.444,
       "size": 8.6
@@ -4508,7 +4508,7 @@
       "lng": -83.9207,
       "label": "United States, Tennessee, Knoxville",
       "visits": 1,
-      "last_visit": "21-Sep-2026 08:50:44",
+      "last_visit": "09-Dec-2026 18:36:31",
       "x": 26.689,
       "y": 30.022,
       "size": 8.6
