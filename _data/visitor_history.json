@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T23:20:11+00:00",
+  "updated_at": "2026-12-09T07:50:36+00:00",
   "total_visits": 993,
   "location_count": 489,
   "locations": [
@@ -18,7 +18,7 @@
       "lng": -121.895,
       "label": "United States, California, San Jose",
       "visits": 72,
-      "last_visit": "08-Dec-2026 03:36:52",
+      "last_visit": "09-Dec-2026 01:03:53",
       "x": 16.14,
       "y": 29.256,
       "size": 18.0
@@ -388,7 +388,7 @@
       "lng": -122.371,
       "label": "United States, California, Burlingame",
       "visits": 3,
-      "last_visit": "07-Dec-2026 02:55:40",
+      "last_visit": "09-Dec-2026 02:54:03",
       "x": 16.008,
       "y": 29.129,
       "size": 9.77
@@ -598,7 +598,7 @@
       "lng": -79.4167,
       "label": "Canada, Ontario, Toronto",
       "visits": 2,
-      "last_visit": "22-Oct-2026 20:40:46",
+      "last_visit": "09-Dec-2026 04:26:06",
       "x": 27.94,
       "y": 25.741,
       "size": 9.26
@@ -678,7 +678,7 @@
       "lng": 138.0,
       "label": "Japan, ,",
       "visits": 2,
-      "last_visit": "23-Oct-2026 19:17:58",
+      "last_visit": "09-Dec-2026 01:56:50",
       "x": 88.333,
       "y": 30.0,
       "size": 9.26
@@ -3288,7 +3288,7 @@
       "lng": -104.8738,
       "label": "United States, Colorado, Englewood",
       "visits": 1,
-      "last_visit": "03-Dec-2026 09:26:10",
+      "last_visit": "09-Dec-2026 07:12:50",
       "x": 20.868,
       "y": 27.987,
       "size": 8.6
