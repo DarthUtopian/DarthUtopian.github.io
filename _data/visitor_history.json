@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T23:13:32+00:00",
-  "total_visits": 993,
-  "location_count": 489,
+  "updated_at": "2026-12-10T11:28:24+00:00",
+  "total_visits": 995,
+  "location_count": 490,
   "locations": [
     {
       "lat": 37.7749,
@@ -378,7 +378,7 @@
       "lng": -122.2536,
       "label": "United States, California, Berkeley",
       "visits": 3,
-      "last_visit": "07-Dec-2026 00:47:40",
+      "last_visit": "09-Dec-2026 23:18:46",
       "x": 16.041,
       "y": 28.963,
       "size": 9.77
@@ -388,7 +388,7 @@
       "lng": -122.371,
       "label": "United States, California, Burlingame",
       "visits": 3,
-      "last_visit": "09-Dec-2026 02:54:03",
+      "last_visit": "10-Dec-2026 03:13:01",
       "x": 16.008,
       "y": 29.129,
       "size": 9.77
@@ -1291,6 +1291,16 @@
       "last_visit": "29-Nov-2026 20:04:09",
       "x": 27.748,
       "y": 27.533,
+      "size": 9.26
+    },
+    {
+      "lat": 41.8267,
+      "lng": -71.3977,
+      "label": "United States, Rhode Island, Providence",
+      "visits": 2,
+      "last_visit": "10-Dec-2026 03:12:19",
+      "x": 30.167,
+      "y": 26.763,
       "size": 9.26
     },
     {
@@ -3288,7 +3298,7 @@
       "lng": -104.8738,
       "label": "United States, Colorado, Englewood",
       "visits": 1,
-      "last_visit": "09-Dec-2026 07:12:50",
+      "last_visit": "10-Dec-2026 00:49:28",
       "x": 20.868,
       "y": 27.987,
       "size": 8.6
