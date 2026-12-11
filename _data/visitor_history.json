@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T04:40:04+00:00",
-  "total_visits": 995,
+  "updated_at": "2026-12-11T21:47:16+00:00",
+  "total_visits": 1006,
   "location_count": 490,
   "locations": [
     {
@@ -18,7 +18,7 @@
       "lng": -121.895,
       "label": "United States, California, San Jose",
       "visits": 72,
-      "last_visit": "11-Dec-2026 00:37:24",
+      "last_visit": "11-Dec-2026 21:09:44",
       "x": 16.14,
       "y": 29.256,
       "size": 18.0
@@ -52,6 +52,16 @@
       "x": 29.318,
       "y": 27.651,
       "size": 12.77
+    },
+    {
+      "lat": 22.25,
+      "lng": 114.1667,
+      "label": "Hong Kong, ,",
+      "visits": 12,
+      "last_visit": "11-Dec-2026 21:28:18",
+      "x": 81.713,
+      "y": 37.639,
+      "size": 12.54
     },
     {
       "lat": 39.9289,
@@ -178,7 +188,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "10-Dec-2026 13:53:40",
+      "last_visit": "11-Dec-2026 08:02:01",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -644,16 +654,6 @@
       "size": 9.26
     },
     {
-      "lat": 22.25,
-      "lng": 114.1667,
-      "label": "Hong Kong, ,",
-      "visits": 2,
-      "last_visit": "21-Oct-2026 14:56:31",
-      "x": 81.713,
-      "y": 37.639,
-      "size": 9.26
-    },
-    {
       "lat": 28.6,
       "lng": 77.2,
       "label": "India, Delhi, New Delhi",
@@ -741,6 +741,16 @@
       "last_visit": "08-Dec-2026 12:53:41",
       "x": 83.757,
       "y": 36.089,
+      "size": 9.26
+    },
+    {
+      "lat": 24.8047,
+      "lng": 120.9714,
+      "label": "Taiwan, T'ai-wan, Hsinchu",
+      "visits": 2,
+      "last_visit": "11-Dec-2026 21:11:35",
+      "x": 83.603,
+      "y": 36.22,
       "size": 9.26
     },
     {
@@ -2604,16 +2614,6 @@
       "size": 8.6
     },
     {
-      "lat": 24.8047,
-      "lng": 120.9714,
-      "label": "Taiwan, T'ai-wan, Hsinchu",
-      "visits": 1,
-      "last_visit": "04-Nov-2026 19:30:40",
-      "x": 83.603,
-      "y": 36.22,
-      "size": 8.6
-    },
-    {
       "lat": 22.6333,
       "lng": 120.35,
       "label": "Taiwan, T'ai-wan, Kaohsiung",
@@ -4268,7 +4268,7 @@
       "lng": -95.894,
       "label": "United States, Oklahoma, Bartlesville",
       "visits": 1,
-      "last_visit": "21-Jul-2026 21:47:12",
+      "last_visit": "11-Dec-2026 16:56:26",
       "x": 23.363,
       "y": 29.605,
       "size": 8.6
