@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:28:24+00:00",
+  "updated_at": "2026-12-11T04:40:04+00:00",
   "total_visits": 995,
   "location_count": 490,
   "locations": [
@@ -8,7 +8,7 @@
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "09-Dec-2026 21:09:41",
+      "last_visit": "10-Dec-2026 18:38:59",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -18,7 +18,7 @@
       "lng": -121.895,
       "label": "United States, California, San Jose",
       "visits": 72,
-      "last_visit": "09-Dec-2026 01:03:53",
+      "last_visit": "11-Dec-2026 00:37:24",
       "x": 16.14,
       "y": 29.256,
       "size": 18.0
@@ -118,7 +118,7 @@
       "lng": -79.9561,
       "label": "United States, Pennsylvania, Pittsburgh",
       "visits": 7,
-      "last_visit": "05-Dec-2026 23:13:46",
+      "last_visit": "10-Dec-2026 23:20:49",
       "x": 27.79,
       "y": 27.531,
       "size": 11.23
@@ -178,7 +178,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "09-Dec-2026 15:28:47",
+      "last_visit": "10-Dec-2026 13:53:40",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -198,7 +198,7 @@
       "lng": -84.4635,
       "label": "United States, Georgia, Atlanta",
       "visits": 5,
-      "last_visit": "08-Dec-2026 02:57:01",
+      "last_visit": "11-Dec-2026 03:03:33",
       "x": 26.538,
       "y": 31.183,
       "size": 10.58
@@ -298,7 +298,7 @@
       "lng": -75.7,
       "label": "Canada, Ontario, Ottawa",
       "visits": 3,
-      "last_visit": "05-Dec-2026 19:45:27",
+      "last_visit": "10-Dec-2026 17:03:37",
       "x": 28.972,
       "y": 24.769,
       "size": 9.77
@@ -958,7 +958,7 @@
       "lng": -84.388,
       "label": "United States, Georgia, Atlanta",
       "visits": 2,
-      "last_visit": "19-Sep-2026 21:12:01",
+      "last_visit": "10-Dec-2026 17:11:34",
       "x": 26.559,
       "y": 31.251,
       "size": 9.26
@@ -1008,7 +1008,7 @@
       "lng": -76.5967,
       "label": "United States, Maryland, Baltimore",
       "visits": 2,
-      "last_visit": "02-Dec-2026 02:31:14",
+      "last_visit": "10-Dec-2026 14:30:51",
       "x": 28.723,
       "y": 28.151,
       "size": 9.26
@@ -1378,7 +1378,7 @@
       "lng": -121.8034,
       "label": "United States, Washington, Seattle",
       "visits": 2,
-      "last_visit": "21-Sep-2026 21:47:54",
+      "last_visit": "11-Dec-2026 00:13:01",
       "x": 16.166,
       "y": 23.649,
       "size": 9.26
