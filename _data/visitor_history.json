@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T11:45:19+00:00",
-  "total_visits": 1006,
-  "location_count": 490,
+  "updated_at": "2026-12-13T04:06:06+00:00",
+  "total_visits": 1007,
+  "location_count": 491,
   "locations": [
     {
       "lat": 37.7749,
@@ -128,7 +128,7 @@
       "lng": -79.9561,
       "label": "United States, Pennsylvania, Pittsburgh",
       "visits": 7,
-      "last_visit": "10-Dec-2026 23:20:49",
+      "last_visit": "12-Dec-2026 23:13:40",
       "x": 27.79,
       "y": 27.531,
       "size": 11.23
@@ -188,7 +188,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "11-Dec-2026 08:02:01",
+      "last_visit": "12-Dec-2026 12:41:03",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -208,7 +208,7 @@
       "lng": -84.4635,
       "label": "United States, Georgia, Atlanta",
       "visits": 5,
-      "last_visit": "11-Dec-2026 03:03:33",
+      "last_visit": "13-Dec-2026 02:57:45",
       "x": 26.538,
       "y": 31.183,
       "size": 10.58
@@ -1671,6 +1671,16 @@
       "last_visit": "21-Oct-2026 01:20:09",
       "x": 28.0,
       "y": 25.694,
+      "size": 8.6
+    },
+    {
+      "lat": 44.52,
+      "lng": -79.99,
+      "label": "Canada, Ontario, Wasaga Beach",
+      "visits": 1,
+      "last_visit": "12-Dec-2026 16:36:48",
+      "x": 27.781,
+      "y": 25.267,
       "size": 8.6
     },
     {
@@ -3298,7 +3308,7 @@
       "lng": -104.8738,
       "label": "United States, Colorado, Englewood",
       "visits": 1,
-      "last_visit": "12-Dec-2026 06:01:05",
+      "last_visit": "12-Dec-2026 15:10:27",
       "x": 20.868,
       "y": 27.987,
       "size": 8.6
