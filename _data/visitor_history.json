@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T04:06:06+00:00",
+  "updated_at": "2026-12-13T19:24:25+00:00",
   "total_visits": 1007,
   "location_count": 491,
   "locations": [
@@ -8,7 +8,7 @@
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "12-Dec-2026 05:37:01",
+      "last_visit": "13-Dec-2026 16:28:48",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -38,7 +38,7 @@
       "lng": -97.0,
       "label": "United States, ,",
       "visits": 16,
-      "last_visit": "09-Dec-2026 23:07:58",
+      "last_visit": "13-Dec-2026 05:16:11",
       "x": 23.056,
       "y": 28.889,
       "size": 13.4
@@ -188,7 +188,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "12-Dec-2026 12:41:03",
+      "last_visit": "13-Dec-2026 09:53:50",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -338,7 +338,7 @@
       "lng": 126.9783,
       "label": "Korea, Republic of, Seoul-t'ukpyolsi, Seoul",
       "visits": 3,
-      "last_visit": "29-Nov-2026 03:47:09",
+      "last_visit": "13-Dec-2026 07:40:35",
       "x": 85.272,
       "y": 29.112,
       "size": 9.77
@@ -3828,7 +3828,7 @@
       "lng": -83.7133,
       "label": "United States, Michigan, Ann Arbor",
       "visits": 1,
-      "last_visit": "04-Nov-2026 07:04:12",
+      "last_visit": "13-Dec-2026 08:51:12",
       "x": 26.746,
       "y": 26.515,
       "size": 8.6
