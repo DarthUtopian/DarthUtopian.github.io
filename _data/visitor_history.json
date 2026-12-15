@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-14T08:41:48+00:00",
-  "total_visits": 1007,
-  "location_count": 491,
+  "updated_at": "2026-12-15T06:21:19+00:00",
+  "total_visits": 1008,
+  "location_count": 492,
   "locations": [
     {
       "lat": 37.7749,
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "14-Dec-2026 08:25:16",
+      "last_visit": "15-Dec-2026 02:01:21",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -18,7 +18,7 @@
       "lng": -121.895,
       "label": "United States, California, San Jose",
       "visits": 72,
-      "last_visit": "11-Dec-2026 21:09:44",
+      "last_visit": "15-Dec-2026 02:28:16",
       "x": 16.14,
       "y": 29.256,
       "size": 18.0
@@ -188,7 +188,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "13-Dec-2026 09:53:50",
+      "last_visit": "14-Dec-2026 21:36:54",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -208,7 +208,7 @@
       "lng": -84.4635,
       "label": "United States, Georgia, Atlanta",
       "visits": 5,
-      "last_visit": "13-Dec-2026 02:57:45",
+      "last_visit": "15-Dec-2026 02:56:32",
       "x": 26.538,
       "y": 31.183,
       "size": 10.58
@@ -468,7 +468,7 @@
       "lng": -75.597,
       "label": "United States, Delaware, Wilmington",
       "visits": 3,
-      "last_visit": "30-Nov-2026 05:22:30",
+      "last_visit": "14-Dec-2026 16:09:39",
       "x": 29.001,
       "y": 28.02,
       "size": 9.77
@@ -2681,6 +2681,16 @@
       "last_visit": "02-Aug-2026 16:11:36",
       "x": 60.426,
       "y": 23.83,
+      "size": 8.6
+    },
+    {
+      "lat": 25.2582,
+      "lng": 55.3047,
+      "label": "United Arab Emirates, Dubai, Dubai",
+      "visits": 1,
+      "last_visit": "14-Dec-2026 09:35:28",
+      "x": 65.362,
+      "y": 35.968,
       "size": 8.6
     },
     {
