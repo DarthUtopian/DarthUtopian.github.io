@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T06:21:19+00:00",
-  "total_visits": 1008,
+  "updated_at": "2026-12-16T02:33:19+00:00",
+  "total_visits": 1009,
   "location_count": 492,
   "locations": [
     {
@@ -8,7 +8,7 @@
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "15-Dec-2026 02:01:21",
+      "last_visit": "15-Dec-2026 22:45:52",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -128,7 +128,7 @@
       "lng": -79.9561,
       "label": "United States, Pennsylvania, Pittsburgh",
       "visits": 7,
-      "last_visit": "14-Dec-2026 00:09:32",
+      "last_visit": "15-Dec-2026 21:25:11",
       "x": 27.79,
       "y": 27.531,
       "size": 11.23
@@ -188,7 +188,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "14-Dec-2026 21:36:54",
+      "last_visit": "15-Dec-2026 19:10:57",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -388,7 +388,7 @@
       "lng": -122.2536,
       "label": "United States, California, Berkeley",
       "visits": 3,
-      "last_visit": "09-Dec-2026 23:18:46",
+      "last_visit": "16-Dec-2026 01:22:18",
       "x": 16.041,
       "y": 28.963,
       "size": 9.77
@@ -578,7 +578,7 @@
       "lng": -95.0,
       "label": "Canada, ,",
       "visits": 2,
-      "last_visit": "28-Oct-2026 15:03:32",
+      "last_visit": "15-Dec-2026 20:07:56",
       "x": 23.611,
       "y": 16.667,
       "size": 9.26
@@ -611,6 +611,16 @@
       "last_visit": "09-Dec-2026 14:35:19",
       "x": 27.94,
       "y": 25.741,
+      "size": 9.26
+    },
+    {
+      "lat": 31.8639,
+      "lng": 117.2808,
+      "label": "China, Anhui, Hefei",
+      "visits": 2,
+      "last_visit": "15-Dec-2026 07:31:44",
+      "x": 82.578,
+      "y": 32.298,
       "size": 9.26
     },
     {
@@ -1744,16 +1754,6 @@
       "size": 8.6
     },
     {
-      "lat": 31.8639,
-      "lng": 117.2808,
-      "label": "China, Anhui, Hefei",
-      "visits": 1,
-      "last_visit": "19-Sep-2026 05:34:01",
-      "x": 82.578,
-      "y": 32.298,
-      "size": 8.6
-    },
-    {
       "lat": 29.5628,
       "lng": 106.5528,
       "label": "China, Chongqing, Chongqing",
@@ -2008,7 +2008,7 @@
       "lng": 120.1614,
       "label": "China, Zhejiang, Hangzhou",
       "visits": 1,
-      "last_visit": "09-Dec-2026 19:16:33",
+      "last_visit": "15-Dec-2026 22:41:17",
       "x": 83.378,
       "y": 33.17,
       "size": 8.6
