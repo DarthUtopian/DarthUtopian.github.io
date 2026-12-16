@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-16T02:33:19+00:00",
-  "total_visits": 1009,
-  "location_count": 492,
+  "updated_at": "2026-12-16T14:04:39+00:00",
+  "total_visits": 1010,
+  "location_count": 493,
   "locations": [
     {
       "lat": 37.7749,
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "15-Dec-2026 22:45:52",
+      "last_visit": "16-Dec-2026 06:40:56",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -438,7 +438,7 @@
       "lng": -117.1573,
       "label": "United States, California, San Diego",
       "visits": 3,
-      "last_visit": "14-Dec-2026 02:57:44",
+      "last_visit": "16-Dec-2026 04:58:17",
       "x": 17.456,
       "y": 31.825,
       "size": 9.77
@@ -1408,7 +1408,7 @@
       "lng": -117.4291,
       "label": "United States, Washington, Spokane",
       "visits": 2,
-      "last_visit": "29-Nov-2026 07:44:43",
+      "last_visit": "16-Dec-2026 08:46:11",
       "x": 17.381,
       "y": 23.522,
       "size": 9.26
@@ -4491,6 +4491,16 @@
       "last_visit": "06-Sep-2026 18:44:35",
       "x": 27.707,
       "y": 27.69,
+      "size": 8.6
+    },
+    {
+      "lat": 41.5854,
+      "lng": -71.2574,
+      "label": "United States, Rhode Island, Portsmouth",
+      "visits": 1,
+      "last_visit": "16-Dec-2026 04:39:59",
+      "x": 30.206,
+      "y": 26.897,
       "size": 8.6
     },
     {
