@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T09:26:36+00:00",
-  "total_visits": 1010,
-  "location_count": 493,
+  "updated_at": "2026-12-17T23:49:25+00:00",
+  "total_visits": 1012,
+  "location_count": 495,
   "locations": [
     {
       "lat": 37.7749,
@@ -3044,6 +3044,16 @@
       "size": 8.6
     },
     {
+      "lat": 37.6745,
+      "lng": -122.0883,
+      "label": "United States, California, Hayward",
+      "visits": 1,
+      "last_visit": "17-Dec-2026 23:26:08",
+      "x": 16.087,
+      "y": 29.07,
+      "size": 8.6
+    },
+    {
       "lat": 38.6319,
       "lng": -122.8971,
       "label": "United States, California, Healdsburg",
@@ -3311,6 +3321,16 @@
       "last_visit": "16-Jun-2026 19:32:35",
       "x": 16.13,
       "y": 28.694,
+      "size": 8.6
+    },
+    {
+      "lat": 34.273,
+      "lng": -119.163,
+      "label": "United States, California, Ventura",
+      "visits": 1,
+      "last_visit": "17-Dec-2026 22:08:34",
+      "x": 16.899,
+      "y": 30.959,
       "size": 8.6
     },
     {
