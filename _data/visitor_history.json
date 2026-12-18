@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:41:39+00:00",
+  "updated_at": "2026-12-18T11:00:15+00:00",
   "total_visits": 1012,
   "location_count": 495,
   "locations": [
@@ -188,7 +188,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "17-Dec-2026 06:46:20",
+      "last_visit": "18-Dec-2026 06:43:20",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -1408,7 +1408,7 @@
       "lng": -117.4291,
       "label": "United States, Washington, Spokane",
       "visits": 2,
-      "last_visit": "16-Dec-2026 08:46:11",
+      "last_visit": "18-Dec-2026 04:56:10",
       "x": 17.381,
       "y": 23.522,
       "size": 9.26
