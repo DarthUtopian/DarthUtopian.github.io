@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:49:25+00:00",
+  "updated_at": "2026-12-18T04:41:39+00:00",
   "total_visits": 1012,
   "location_count": 495,
   "locations": [
@@ -238,7 +238,7 @@
       "lng": 105.0,
       "label": "China, ,",
       "visits": 4,
-      "last_visit": "03-Dec-2026 11:04:37",
+      "last_visit": "17-Dec-2026 23:55:32",
       "x": 79.167,
       "y": 30.556,
       "size": 10.2
@@ -438,7 +438,7 @@
       "lng": -117.1573,
       "label": "United States, California, San Diego",
       "visits": 3,
-      "last_visit": "16-Dec-2026 04:58:17",
+      "last_visit": "18-Dec-2026 02:12:01",
       "x": 17.456,
       "y": 31.825,
       "size": 9.77
