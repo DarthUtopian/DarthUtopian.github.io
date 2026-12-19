@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19T16:46:15+00:00",
-  "total_visits": 1013,
-  "location_count": 495,
+  "updated_at": "2026-12-19T20:07:32+00:00",
+  "total_visits": 1014,
+  "location_count": 496,
   "locations": [
     {
       "lat": 37.7749,
@@ -3231,6 +3231,16 @@
       "last_visit": "16-Oct-2026 17:48:19",
       "x": 15.994,
       "y": 29.002,
+      "size": 8.6
+    },
+    {
+      "lat": 37.7367,
+      "lng": -122.4572,
+      "label": "United States, California, San Francisco",
+      "visits": 1,
+      "last_visit": "19-Dec-2026 18:12:20",
+      "x": 15.984,
+      "y": 29.035,
       "size": 8.6
     },
     {
