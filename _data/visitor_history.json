@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:12:34+00:00",
+  "updated_at": "2026-12-20T08:38:59+00:00",
   "total_visits": 1014,
   "location_count": 496,
   "locations": [
@@ -438,7 +438,7 @@
       "lng": -117.1573,
       "label": "United States, California, San Diego",
       "visits": 3,
-      "last_visit": "19-Dec-2026 13:03:54",
+      "last_visit": "20-Dec-2026 06:44:53",
       "x": 17.456,
       "y": 31.825,
       "size": 9.77
