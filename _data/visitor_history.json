@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-22T16:32:52+00:00",
-  "total_visits": 1019,
-  "location_count": 499,
+  "updated_at": "2026-12-22T21:50:13+00:00",
+  "total_visits": 1020,
+  "location_count": 500,
   "locations": [
     {
       "lat": 37.7749,
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "22-Dec-2026 12:33:29",
+      "last_visit": "22-Dec-2026 18:25:30",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -38,7 +38,7 @@
       "lng": -97.0,
       "label": "United States, ,",
       "visits": 16,
-      "last_visit": "21-Dec-2026 20:17:07",
+      "last_visit": "22-Dec-2026 17:54:48",
       "x": 23.056,
       "y": 28.889,
       "size": 13.4
@@ -188,7 +188,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "21-Dec-2026 13:00:58",
+      "last_visit": "22-Dec-2026 20:44:33",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -3751,6 +3751,16 @@
       "last_visit": "27-Jun-2026 04:28:28",
       "x": 26.644,
       "y": 29.373,
+      "size": 8.6
+    },
+    {
+      "lat": 39.2966,
+      "lng": -76.6073,
+      "label": "United States, Maryland, Baltimore",
+      "visits": 1,
+      "last_visit": "22-Dec-2026 20:19:55",
+      "x": 28.72,
+      "y": 28.169,
       "size": 8.6
     },
     {
