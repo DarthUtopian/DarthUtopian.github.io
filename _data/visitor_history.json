@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T01:59:41+00:00",
-  "total_visits": 1017,
+  "updated_at": "2026-12-22T08:44:08+00:00",
+  "total_visits": 1018,
   "location_count": 499,
   "locations": [
     {
@@ -8,7 +8,7 @@
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "19-Dec-2026 12:25:22",
+      "last_visit": "22-Dec-2026 05:38:27",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -294,6 +294,16 @@
       "size": 10.2
     },
     {
+      "lat": 32.7153,
+      "lng": -117.1573,
+      "label": "United States, California, San Diego",
+      "visits": 4,
+      "last_visit": "22-Dec-2026 02:27:37",
+      "x": 17.456,
+      "y": 31.825,
+      "size": 10.2
+    },
+    {
       "lat": 40.4406,
       "lng": -79.9959,
       "label": "United States, Pennsylvania, Pittsburgh",
@@ -431,16 +441,6 @@
       "last_visit": "16-Jun-2026 22:50:13",
       "x": 17.463,
       "y": 31.774,
-      "size": 9.77
-    },
-    {
-      "lat": 32.7153,
-      "lng": -117.1573,
-      "label": "United States, California, San Diego",
-      "visits": 3,
-      "last_visit": "21-Dec-2026 03:10:53",
-      "x": 17.456,
-      "y": 31.825,
       "size": 9.77
     },
     {
@@ -748,7 +748,7 @@
       "lng": 121.525,
       "label": "Taiwan, T'ai-pei, Taipei",
       "visits": 2,
-      "last_visit": "08-Dec-2026 12:53:41",
+      "last_visit": "22-Dec-2026 05:38:39",
       "x": 83.757,
       "y": 36.089,
       "size": 9.26
