@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T08:44:08+00:00",
-  "total_visits": 1018,
+  "updated_at": "2026-12-22T16:32:52+00:00",
+  "total_visits": 1019,
   "location_count": 499,
   "locations": [
     {
@@ -8,7 +8,7 @@
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "22-Dec-2026 05:38:27",
+      "last_visit": "22-Dec-2026 12:33:29",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -68,7 +68,7 @@
       "lng": 116.3883,
       "label": "China, Beijing, Beijing",
       "visits": 9,
-      "last_visit": "03-Dec-2026 14:29:29",
+      "last_visit": "22-Dec-2026 12:24:57",
       "x": 82.33,
       "y": 27.817,
       "size": 11.8
@@ -361,6 +361,16 @@
       "last_visit": "24-Jun-2026 01:12:30",
       "x": 22.462,
       "y": 39.203,
+      "size": 9.77
+    },
+    {
+      "lat": 1.2931,
+      "lng": 103.8558,
+      "label": "Singapore, , Singapore",
+      "visits": 3,
+      "last_visit": "22-Dec-2026 11:30:06",
+      "x": 78.849,
+      "y": 49.282,
       "size": 9.77
     },
     {
@@ -721,16 +731,6 @@
       "last_visit": "03-Nov-2026 08:39:42",
       "x": 56.944,
       "y": 24.444,
-      "size": 9.26
-    },
-    {
-      "lat": 1.2931,
-      "lng": 103.8558,
-      "label": "Singapore, , Singapore",
-      "visits": 2,
-      "last_visit": "27-Nov-2026 14:39:38",
-      "x": 78.849,
-      "y": 49.282,
       "size": 9.26
     },
     {
@@ -2178,7 +2178,7 @@
       "lng": 6.1053,
       "label": "Germany, Nordrhein-Westfalen, Aachen",
       "visits": 1,
-      "last_visit": "20-Jul-2026 10:05:15",
+      "last_visit": "22-Dec-2026 11:33:50",
       "x": 51.696,
       "y": 21.794,
       "size": 8.6
