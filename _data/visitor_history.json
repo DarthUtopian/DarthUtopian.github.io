@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:43:04+00:00",
+  "updated_at": "2026-12-22T01:59:41+00:00",
   "total_visits": 1017,
   "location_count": 499,
   "locations": [
@@ -38,7 +38,7 @@
       "lng": -97.0,
       "label": "United States, ,",
       "visits": 16,
-      "last_visit": "21-Dec-2026 02:55:03",
+      "last_visit": "21-Dec-2026 20:17:07",
       "x": 23.056,
       "y": 28.889,
       "size": 13.4
@@ -1578,7 +1578,7 @@
       "lng": -43.2333,
       "label": "Brazil, Rio de Janeiro, Rio De Janeiro",
       "visits": 1,
-      "last_visit": "20-Aug-2026 02:43:54",
+      "last_visit": "22-Dec-2026 00:21:14",
       "x": 37.991,
       "y": 62.722,
       "size": 8.6
