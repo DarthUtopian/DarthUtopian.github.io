@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-23T01:59:53+00:00",
-  "total_visits": 1021,
-  "location_count": 500,
+  "updated_at": "2026-12-23T16:24:03+00:00",
+  "total_visits": 1023,
+  "location_count": 502,
   "locations": [
     {
       "lat": 37.7749,
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "22-Dec-2026 18:25:30",
+      "last_visit": "23-Dec-2026 15:55:41",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -38,7 +38,7 @@
       "lng": -97.0,
       "label": "United States, ,",
       "visits": 16,
-      "last_visit": "22-Dec-2026 17:54:48",
+      "last_visit": "23-Dec-2026 15:41:57",
       "x": 23.056,
       "y": 28.889,
       "size": 13.4
@@ -188,7 +188,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "22-Dec-2026 20:44:33",
+      "last_visit": "23-Dec-2026 12:34:59",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -328,7 +328,7 @@
       "lng": 10.0,
       "label": "Denmark, ,",
       "visits": 3,
-      "last_visit": "25-Nov-2026 19:28:19",
+      "last_visit": "23-Dec-2026 08:27:28",
       "x": 52.778,
       "y": 18.889,
       "size": 9.77
@@ -368,7 +368,7 @@
       "lng": 103.8558,
       "label": "Singapore, , Singapore",
       "visits": 3,
-      "last_visit": "22-Dec-2026 11:30:06",
+      "last_visit": "23-Dec-2026 08:32:15",
       "x": 78.849,
       "y": 49.282,
       "size": 9.77
@@ -2334,6 +2334,26 @@
       "size": 8.6
     },
     {
+      "lat": 42.8333,
+      "lng": 12.8333,
+      "label": "Italy, ,",
+      "visits": 1,
+      "last_visit": "23-Dec-2026 15:01:32",
+      "x": 53.565,
+      "y": 26.204,
+      "size": 8.6
+    },
+    {
+      "lat": 40.9167,
+      "lng": 14.3,
+      "label": "Italy, Campania, Afragola",
+      "visits": 1,
+      "last_visit": "23-Dec-2026 10:51:07",
+      "x": 53.972,
+      "y": 27.268,
+      "size": 8.6
+    },
+    {
       "lat": 34.6913,
       "lng": 135.183,
       "label": "Japan, Hyogo, Kobe",
@@ -3368,7 +3388,7 @@
       "lng": -104.8738,
       "label": "United States, Colorado, Englewood",
       "visits": 1,
-      "last_visit": "20-Dec-2026 21:59:29",
+      "last_visit": "23-Dec-2026 02:43:55",
       "x": 20.868,
       "y": 27.987,
       "size": 8.6
