@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T01:46:30+00:00",
-  "total_visits": 1025,
+  "updated_at": "2026-12-24T08:30:49+00:00",
+  "total_visits": 1026,
   "location_count": 503,
   "locations": [
     {
@@ -128,7 +128,7 @@
       "lng": -79.9561,
       "label": "United States, Pennsylvania, Pittsburgh",
       "visits": 7,
-      "last_visit": "23-Dec-2026 21:38:24",
+      "last_visit": "24-Dec-2026 02:19:14",
       "x": 27.79,
       "y": 27.531,
       "size": 11.23
@@ -1321,6 +1321,16 @@
       "last_visit": "29-Nov-2026 20:04:09",
       "x": 27.748,
       "y": 27.533,
+      "size": 9.26
+    },
+    {
+      "lat": 40.473,
+      "lng": -79.95,
+      "label": "United States, Pennsylvania, Pittsburgh",
+      "visits": 2,
+      "last_visit": "24-Dec-2026 06:23:57",
+      "x": 27.792,
+      "y": 27.515,
       "size": 9.26
     },
     {
@@ -3898,7 +3908,7 @@
       "lng": -71.0843,
       "label": "United States, Massachusetts, Cambridge",
       "visits": 1,
-      "last_visit": "24-Aug-2026 03:34:41",
+      "last_visit": "24-Dec-2026 08:12:36",
       "x": 30.254,
       "y": 26.465,
       "size": 8.6
@@ -4541,16 +4551,6 @@
       "last_visit": "18-Jul-2026 20:14:09",
       "x": 27.771,
       "y": 27.536,
-      "size": 8.6
-    },
-    {
-      "lat": 40.473,
-      "lng": -79.95,
-      "label": "United States, Pennsylvania, Pittsburgh",
-      "visits": 1,
-      "last_visit": "12-Dec-2026 06:41:12",
-      "x": 27.792,
-      "y": 27.515,
       "size": 8.6
     },
     {
