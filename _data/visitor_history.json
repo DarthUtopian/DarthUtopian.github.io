@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T08:30:49+00:00",
-  "total_visits": 1026,
+  "updated_at": "2026-12-24T21:23:50+00:00",
+  "total_visits": 1027,
   "location_count": 503,
   "locations": [
     {
@@ -198,7 +198,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "23-Dec-2026 12:34:59",
+      "last_visit": "24-Dec-2026 17:47:11",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -461,6 +461,16 @@
       "last_visit": "13-Oct-2026 03:22:02",
       "x": 16.117,
       "y": 29.011,
+      "size": 9.77
+    },
+    {
+      "lat": 34.273,
+      "lng": -119.163,
+      "label": "United States, California, Ventura",
+      "visits": 3,
+      "last_visit": "24-Dec-2026 19:29:13",
+      "x": 16.899,
+      "y": 30.959,
       "size": 9.77
     },
     {
@@ -921,16 +931,6 @@
       "last_visit": "25-Jun-2026 17:45:02",
       "x": 16.101,
       "y": 29.24,
-      "size": 9.26
-    },
-    {
-      "lat": 34.273,
-      "lng": -119.163,
-      "label": "United States, California, Ventura",
-      "visits": 2,
-      "last_visit": "19-Dec-2026 05:59:31",
-      "x": 16.899,
-      "y": 30.959,
       "size": 9.26
     },
     {
