@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T21:27:39+00:00",
-  "total_visits": 1023,
-  "location_count": 502,
+  "updated_at": "2026-12-24T01:46:30+00:00",
+  "total_visits": 1025,
+  "location_count": 503,
   "locations": [
     {
       "lat": 37.7749,
@@ -128,7 +128,7 @@
       "lng": -79.9561,
       "label": "United States, Pennsylvania, Pittsburgh",
       "visits": 7,
-      "last_visit": "15-Dec-2026 21:25:11",
+      "last_visit": "23-Dec-2026 21:38:24",
       "x": 27.79,
       "y": 27.531,
       "size": 11.23
@@ -151,6 +151,16 @@
       "last_visit": "20-Nov-2026 11:50:33",
       "x": 83.722,
       "y": 32.752,
+      "size": 10.92
+    },
+    {
+      "lat": 32.7153,
+      "lng": -117.1573,
+      "label": "United States, California, San Diego",
+      "visits": 6,
+      "last_visit": "24-Dec-2026 01:24:37",
+      "x": 17.456,
+      "y": 31.825,
       "size": 10.92
     },
     {
@@ -198,19 +208,9 @@
       "lng": -122.0574,
       "label": "United States, California, Mountain View",
       "visits": 5,
-      "last_visit": "16-Oct-2026 20:17:03",
+      "last_visit": "24-Dec-2026 01:19:21",
       "x": 16.095,
       "y": 29.212,
-      "size": 10.58
-    },
-    {
-      "lat": 32.7153,
-      "lng": -117.1573,
-      "label": "United States, California, San Diego",
-      "visits": 5,
-      "last_visit": "23-Dec-2026 01:25:07",
-      "x": 17.456,
-      "y": 31.825,
       "size": 10.58
     },
     {
@@ -988,7 +988,7 @@
       "lng": -84.388,
       "label": "United States, Georgia, Atlanta",
       "visits": 2,
-      "last_visit": "10-Dec-2026 17:11:34",
+      "last_visit": "23-Dec-2026 21:36:30",
       "x": 26.559,
       "y": 31.251,
       "size": 9.26
@@ -2091,6 +2091,16 @@
       "last_visit": "22-Jun-2026 09:00:40",
       "x": 52.84,
       "y": 18.804,
+      "size": 8.6
+    },
+    {
+      "lat": 56.4528,
+      "lng": 9.4043,
+      "label": "Denmark, Midtjyllen, Viborg",
+      "visits": 1,
+      "last_visit": "24-Dec-2026 01:27:47",
+      "x": 52.612,
+      "y": 18.637,
       "size": 8.6
     },
     {
