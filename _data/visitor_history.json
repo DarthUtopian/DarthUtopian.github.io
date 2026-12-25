@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T08:46:11+00:00",
-  "total_visits": 1028,
-  "location_count": 503,
+  "updated_at": "2026-12-25T21:28:14+00:00",
+  "total_visits": 1029,
+  "location_count": 504,
   "locations": [
     {
       "lat": 37.7749,
@@ -398,7 +398,7 @@
       "lng": -0.13,
       "label": "United Kingdom, ,",
       "visits": 3,
-      "last_visit": "27-Nov-2026 23:54:01",
+      "last_visit": "25-Dec-2026 13:10:29",
       "x": 49.964,
       "y": 21.389,
       "size": 9.77
@@ -2331,6 +2331,16 @@
       "last_visit": "17-Jun-2026 14:08:41",
       "x": 74.315,
       "y": 36.713,
+      "size": 8.6
+    },
+    {
+      "lat": 38.9707,
+      "lng": 47.4527,
+      "label": "Iran, Islamic Republic of, East Azarbaijan, Kavir",
+      "visits": 1,
+      "last_visit": "25-Dec-2026 15:19:56",
+      "x": 63.181,
+      "y": 28.35,
       "size": 8.6
     },
     {
