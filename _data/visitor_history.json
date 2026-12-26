@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:23:21+00:00",
+  "updated_at": "2026-12-26T15:08:38+00:00",
   "total_visits": 1030,
   "location_count": 504,
   "locations": [
@@ -198,7 +198,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "26-Dec-2026 00:11:26",
+      "last_visit": "26-Dec-2026 08:53:05",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -3418,7 +3418,7 @@
       "lng": -104.8738,
       "label": "United States, Colorado, Englewood",
       "visits": 1,
-      "last_visit": "23-Dec-2026 02:43:55",
+      "last_visit": "26-Dec-2026 11:58:01",
       "x": 20.868,
       "y": 27.987,
       "size": 8.6
