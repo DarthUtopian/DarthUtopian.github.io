@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T21:28:14+00:00",
-  "total_visits": 1029,
+  "updated_at": "2026-12-26T01:37:06+00:00",
+  "total_visits": 1030,
   "location_count": 504,
   "locations": [
     {
@@ -28,7 +28,7 @@
       "lng": -121.8705,
       "label": "United States, California, Milpitas",
       "visits": 22,
-      "last_visit": "01-Dec-2026 04:11:54",
+      "last_visit": "25-Dec-2026 22:54:02",
       "x": 16.147,
       "y": 29.2,
       "size": 14.5
@@ -38,7 +38,7 @@
       "lng": -97.0,
       "label": "United States, ,",
       "visits": 16,
-      "last_visit": "23-Dec-2026 17:46:22",
+      "last_visit": "25-Dec-2026 23:17:40",
       "x": 23.056,
       "y": 28.889,
       "size": 13.4
@@ -94,6 +94,16 @@
       "size": 11.8
     },
     {
+      "lat": 32.7153,
+      "lng": -117.1573,
+      "label": "United States, California, San Diego",
+      "visits": 8,
+      "last_visit": "26-Dec-2026 01:24:31",
+      "x": 17.456,
+      "y": 31.825,
+      "size": 11.53
+    },
+    {
       "lat": 37.3541,
       "lng": -121.9552,
       "label": "United States, California, Santa Clara",
@@ -121,16 +131,6 @@
       "last_visit": "23-Jun-2026 17:43:39",
       "x": 48.889,
       "y": 27.778,
-      "size": 11.23
-    },
-    {
-      "lat": 32.7153,
-      "lng": -117.1573,
-      "label": "United States, California, San Diego",
-      "visits": 7,
-      "last_visit": "25-Dec-2026 08:36:57",
-      "x": 17.456,
-      "y": 31.825,
       "size": 11.23
     },
     {
@@ -198,7 +198,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "24-Dec-2026 17:47:11",
+      "last_visit": "26-Dec-2026 00:11:26",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
