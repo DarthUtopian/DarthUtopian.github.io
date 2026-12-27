@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T02:46:31+00:00",
-  "total_visits": 1031,
-  "location_count": 504,
+  "updated_at": "2026-12-27T09:57:11+00:00",
+  "total_visits": 1033,
+  "location_count": 505,
   "locations": [
     {
       "lat": 37.7749,
@@ -1431,6 +1431,16 @@
       "last_visit": "18-Dec-2026 04:56:10",
       "x": 17.381,
       "y": 23.522,
+      "size": 9.26
+    },
+    {
+      "lat": 47.7877,
+      "lng": -117.4555,
+      "label": "United States, Washington, Spokane",
+      "visits": 2,
+      "last_visit": "27-Dec-2026 08:27:59",
+      "x": 17.373,
+      "y": 23.451,
       "size": 9.26
     },
     {
