@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T09:57:11+00:00",
-  "total_visits": 1033,
-  "location_count": 505,
+  "updated_at": "2026-12-27T16:53:02+00:00",
+  "total_visits": 1034,
+  "location_count": 506,
   "locations": [
     {
       "lat": 37.7749,
@@ -2334,6 +2334,16 @@
       "size": 8.6
     },
     {
+      "lat": 28.57,
+      "lng": 77.32,
+      "label": "India, Uttar Pradesh, Noida",
+      "visits": 1,
+      "last_visit": "27-Dec-2026 13:53:17",
+      "x": 71.478,
+      "y": 34.128,
+      "size": 8.6
+    },
+    {
       "lat": 23.9167,
       "lng": 87.5333,
       "label": "India, West Bengal, Suri",
@@ -3548,7 +3558,7 @@
       "lng": -82.4584,
       "label": "United States, Florida, Tampa",
       "visits": 1,
-      "last_visit": "22-Oct-2026 17:57:39",
+      "last_visit": "27-Dec-2026 11:44:24",
       "x": 27.095,
       "y": 34.474,
       "size": 8.6
