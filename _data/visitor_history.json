@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-28T01:31:00+00:00",
-  "total_visits": 1035,
-  "location_count": 506,
+  "updated_at": "2026-12-28T20:40:31+00:00",
+  "total_visits": 1037,
+  "location_count": 508,
   "locations": [
     {
       "lat": 37.7749,
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "28-Dec-2026 00:50:02",
+      "last_visit": "28-Dec-2026 20:22:07",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -1494,6 +1494,16 @@
       "size": 8.6
     },
     {
+      "lat": -34.8333,
+      "lng": 138.6833,
+      "label": "Australia, South Australia, Modbury",
+      "visits": 1,
+      "last_visit": "28-Dec-2026 14:51:34",
+      "x": 88.523,
+      "y": 69.352,
+      "size": 8.6
+    },
+    {
       "lat": -37.7806,
       "lng": 145.5683,
       "label": "Australia, Victoria, Launching Place",
@@ -2428,7 +2438,7 @@
       "lng": 139.7514,
       "label": "Japan, Tokyo, Tokyo",
       "visits": 1,
-      "last_visit": "11-Sep-2026 06:49:36",
+      "last_visit": "28-Dec-2026 15:07:45",
       "x": 88.82,
       "y": 30.175,
       "size": 8.6
@@ -5051,6 +5061,16 @@
       "last_visit": "21-Oct-2026 15:51:56",
       "x": 27.601,
       "y": 27.745,
+      "size": 8.6
+    },
+    {
+      "lat": 43.0606,
+      "lng": -88.0981,
+      "label": "United States, Wisconsin, Brookfield",
+      "visits": 1,
+      "last_visit": "28-Dec-2026 18:14:52",
+      "x": 25.528,
+      "y": 26.077,
       "size": 8.6
     },
     {
