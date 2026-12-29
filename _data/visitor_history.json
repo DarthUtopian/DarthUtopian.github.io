@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T20:40:31+00:00",
-  "total_visits": 1037,
-  "location_count": 508,
+  "updated_at": "2026-12-29T03:31:34+00:00",
+  "total_visits": 1040,
+  "location_count": 509,
   "locations": [
     {
       "lat": 37.7749,
@@ -67,11 +67,11 @@
       "lat": 32.7153,
       "lng": -117.1573,
       "label": "United States, California, San Diego",
-      "visits": 10,
-      "last_visit": "28-Dec-2026 01:24:54",
+      "visits": 12,
+      "last_visit": "29-Dec-2026 01:24:33",
       "x": 17.456,
       "y": 31.825,
-      "size": 12.06
+      "size": 12.54
     },
     {
       "lat": 39.9289,
@@ -138,7 +138,7 @@
       "lng": -79.9561,
       "label": "United States, Pennsylvania, Pittsburgh",
       "visits": 7,
-      "last_visit": "24-Dec-2026 02:19:14",
+      "last_visit": "28-Dec-2026 22:36:34",
       "x": 27.79,
       "y": 27.531,
       "size": 11.23
@@ -198,7 +198,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "27-Dec-2026 17:52:16",
+      "last_visit": "29-Dec-2026 02:16:05",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -378,7 +378,7 @@
       "lng": 15.0,
       "label": "Sweden, ,",
       "visits": 3,
-      "last_visit": "07-Dec-2026 20:38:36",
+      "last_visit": "28-Dec-2026 21:50:30",
       "x": 54.167,
       "y": 15.556,
       "size": 9.77
@@ -4971,6 +4971,16 @@
       "last_visit": "14-Oct-2026 06:28:31",
       "x": 16.059,
       "y": 23.515,
+      "size": 8.6
+    },
+    {
+      "lat": 47.1854,
+      "lng": -122.2929,
+      "label": "United States, Washington, Puyallup",
+      "visits": 1,
+      "last_visit": "28-Dec-2026 21:41:13",
+      "x": 16.03,
+      "y": 23.786,
       "size": 8.6
     },
     {
