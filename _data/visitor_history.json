@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T20:18:41+00:00",
-  "total_visits": 1040,
+  "updated_at": "2026-12-30T01:28:21+00:00",
+  "total_visits": 1041,
   "location_count": 509,
   "locations": [
     {
@@ -44,6 +44,16 @@
       "size": 13.4
     },
     {
+      "lat": 32.7153,
+      "lng": -117.1573,
+      "label": "United States, California, San Diego",
+      "visits": 13,
+      "last_visit": "30-Dec-2026 01:24:44",
+      "x": 17.456,
+      "y": 31.825,
+      "size": 12.77
+    },
+    {
       "lat": 40.2288,
       "lng": -74.4551,
       "label": "United States, New Jersey, Perrineville",
@@ -61,16 +71,6 @@
       "last_visit": "11-Dec-2026 21:28:18",
       "x": 81.713,
       "y": 37.639,
-      "size": 12.54
-    },
-    {
-      "lat": 32.7153,
-      "lng": -117.1573,
-      "label": "United States, California, San Diego",
-      "visits": 12,
-      "last_visit": "29-Dec-2026 01:24:33",
-      "x": 17.456,
-      "y": 31.825,
       "size": 12.54
     },
     {
@@ -198,7 +198,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "29-Dec-2026 12:44:28",
+      "last_visit": "30-Dec-2026 00:02:28",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
