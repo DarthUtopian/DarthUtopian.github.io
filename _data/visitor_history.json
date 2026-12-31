@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T02:56:57+00:00",
+  "updated_at": "2026-12-31T10:30:52+00:00",
   "total_visits": 1045,
   "location_count": 510,
   "locations": [
@@ -858,7 +858,7 @@
       "lng": -121.8962,
       "label": "United States, California, Fremont",
       "visits": 2,
-      "last_visit": "19-Oct-2026 04:20:18",
+      "last_visit": "31-Dec-2026 06:58:35",
       "x": 16.14,
       "y": 29.158,
       "size": 9.26
@@ -1858,7 +1858,7 @@
       "lng": 114.1333,
       "label": "China, Guangdong, Shenzhen",
       "visits": 1,
-      "last_visit": "19-Sep-2026 17:48:11",
+      "last_visit": "31-Dec-2026 06:50:19",
       "x": 81.704,
       "y": 37.482,
       "size": 8.6
