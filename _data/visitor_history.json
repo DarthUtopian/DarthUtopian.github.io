@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-30T08:29:26+00:00",
-  "total_visits": 1041,
-  "location_count": 509,
+  "updated_at": "2026-12-31T02:56:57+00:00",
+  "total_visits": 1045,
+  "location_count": 510,
   "locations": [
     {
       "lat": 37.7749,
       "lng": -122.4194,
       "label": "United States, California, San Francisco",
       "visits": 131,
-      "last_visit": "30-Dec-2026 01:52:29",
+      "last_visit": "31-Dec-2026 01:12:40",
       "x": 15.995,
       "y": 29.014,
       "size": 18.0
@@ -18,7 +18,7 @@
       "lng": -121.895,
       "label": "United States, California, San Jose",
       "visits": 72,
-      "last_visit": "23-Dec-2026 20:57:45",
+      "last_visit": "30-Dec-2026 19:57:08",
       "x": 16.14,
       "y": 29.256,
       "size": 18.0
@@ -38,7 +38,7 @@
       "lng": -97.0,
       "label": "United States, ,",
       "visits": 16,
-      "last_visit": "26-Dec-2026 21:43:22",
+      "last_visit": "30-Dec-2026 22:05:25",
       "x": 23.056,
       "y": 28.889,
       "size": 13.4
@@ -47,11 +47,11 @@
       "lat": 32.7153,
       "lng": -117.1573,
       "label": "United States, California, San Diego",
-      "visits": 13,
-      "last_visit": "30-Dec-2026 01:24:44",
+      "visits": 14,
+      "last_visit": "31-Dec-2026 01:24:55",
       "x": 17.456,
       "y": 31.825,
-      "size": 12.77
+      "size": 12.99
     },
     {
       "lat": 40.2288,
@@ -198,7 +198,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "30-Dec-2026 00:02:28",
+      "last_visit": "30-Dec-2026 23:14:45",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -501,6 +501,16 @@
       "last_visit": "15-Jun-2026 23:04:36",
       "x": 26.534,
       "y": 28.895,
+      "size": 9.77
+    },
+    {
+      "lat": 38.9428,
+      "lng": -76.7303,
+      "label": "United States, Maryland, Bowie",
+      "visits": 3,
+      "last_visit": "31-Dec-2026 01:59:00",
+      "x": 28.686,
+      "y": 28.365,
       "size": 9.77
     },
     {
@@ -1438,7 +1448,7 @@
       "lng": -117.4555,
       "label": "United States, Washington, Spokane",
       "visits": 2,
-      "last_visit": "27-Dec-2026 08:27:59",
+      "last_visit": "30-Dec-2026 23:41:28",
       "x": 17.373,
       "y": 23.451,
       "size": 9.26
