@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T07:29:19+00:00",
-  "total_visits": 1046,
+  "updated_at": "2027-01-02T02:50:49+00:00",
+  "total_visits": 1047,
   "location_count": 510,
   "locations": [
     {
@@ -47,11 +47,11 @@
       "lat": 32.7153,
       "lng": -117.1573,
       "label": "United States, California, San Diego",
-      "visits": 15,
-      "last_visit": "01-Jan-2027 01:24:34",
+      "visits": 16,
+      "last_visit": "02-Jan-2027 01:25:17",
       "x": 17.456,
       "y": 31.825,
-      "size": 13.2
+      "size": 13.4
     },
     {
       "lat": 40.2288,
@@ -198,7 +198,7 @@
       "lng": 8.0,
       "label": "Europe, ,",
       "visits": 5,
-      "last_visit": "31-Dec-2026 13:12:20",
+      "last_visit": "02-Jan-2027 00:54:54",
       "x": 52.222,
       "y": 23.889,
       "size": 10.58
@@ -2698,7 +2698,7 @@
       "lng": 8.6184,
       "label": "Switzerland, Zurich, Dubendorf",
       "visits": 1,
-      "last_visit": "01-Nov-2026 19:03:30",
+      "last_visit": "01-Jan-2027 23:46:44",
       "x": 52.394,
       "y": 23.669,
       "size": 8.6
